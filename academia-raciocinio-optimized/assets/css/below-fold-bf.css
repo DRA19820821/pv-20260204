@@ -1,0 +1,712 @@
+/* Below Fold CSS BLACK FRIDAY - Academia do Raciocínio | v1.0 COMPLETO */
+
+/* ===== MUSIC SECTION BLACK FRIDAY ===== */
+.music-section.bf-music-section {
+  background: linear-gradient(135deg, var(--bf-darker) 0%, var(--bf-black) 100%);
+  padding: 4rem 0;
+  border-top: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+.music-slider {
+  margin: 0 -15px;
+}
+
+.music-slider .slick-list {
+  padding: 20px 0 40px;
+}
+
+.music-card.bf-music-card {
+  background: linear-gradient(135deg, var(--bf-dark), var(--bf-black));
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(139, 92, 246, 0.2);
+  transition: all 0.4s;
+  margin: 0 15px;
+  position: relative;
+  border: 2px solid rgba(139, 92, 246, 0.3);
+}
+
+.music-card.bf-music-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 45px rgba(139, 92, 246, 0.4);
+  border-color: var(--purple-500);
+}
+
+.music-card.bf-music-card img {
+  height: 280px;
+  object-fit: cover;
+  width: 100%;
+  border-bottom: 2px solid rgba(139, 92, 246, 0.3);
+}
+
+.music-card.bf-music-card .music-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.music-card.bf-music-card:hover .music-overlay {
+  opacity: 1;
+}
+
+.music-card.bf-music-card .play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background: var(--bf-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.4);
+}
+
+.music-card.bf-music-card:hover .play-icon {
+  background: var(--bf-orange);
+  transform: translate(-50%, -50%) scale(1.15);
+  box-shadow: 0 6px 30px rgba(255, 107, 53, 0.6);
+}
+
+.music-card.bf-music-card .play-icon svg {
+  width: 24px;
+  height: 24px;
+  color: var(--bf-black);
+  margin-left: 3px;
+}
+
+.music-card.bf-music-card .music-content {
+  padding: 1.5rem;
+  position: relative;
+  z-index: 10;
+}
+
+.music-card.bf-music-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--purple-500);
+  font-weight: 700;
+}
+
+.music-card.bf-music-card .music-genre {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+  color: #fff;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.4);
+}
+
+.music-card.bf-music-card p {
+  color: #ddd;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.music-card.bf-music-card .music-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.music-card.bf-music-card .duration,
+.music-card.bf-music-card .tracks {
+  font-size: 0.85rem;
+  color: #ddd;
+  font-weight: 600;
+}
+
+/* ===== MINDMAPS SECTION BLACK FRIDAY ===== */
+.mindmaps-section.bf-mindmaps-section {
+  background: linear-gradient(135deg, var(--bf-black) 0%, var(--bf-darker) 100%);
+  padding: 4rem 0;
+  border-top: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+.mindmaps-slider {
+  margin: 0 -15px;
+}
+
+.mindmaps-slider .slick-list {
+  padding: 20px 0 40px;
+}
+
+.mindmap-card.bf-mindmap-card {
+  background: linear-gradient(135deg, var(--bf-dark), var(--bf-black));
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(16, 185, 129, 0.2);
+  transition: all 0.4s;
+  margin: 0 15px;
+  border: 2px solid rgba(16, 185, 129, 0.3);
+}
+
+.mindmap-card.bf-mindmap-card:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  box-shadow: 0 12px 45px rgba(16, 185, 129, 0.4);
+  border-color: var(--green-500);
+}
+
+.mindmap-card.bf-mindmap-card img {
+  height: 260px;
+  object-fit: cover;
+  width: 100%;
+  border-bottom: 2px solid rgba(16, 185, 129, 0.3);
+}
+
+.mindmap-card.bf-mindmap-card .mindmap-content {
+  padding: 1.5rem;
+}
+
+.mindmap-card.bf-mindmap-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--green-500);
+  font-weight: 700;
+}
+
+.mindmap-card.bf-mindmap-card .mindmap-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--green-500), var(--green-700));
+  color: #fff;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+}
+
+.mindmap-card.bf-mindmap-card p {
+  color: #ddd;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.mindmap-card.bf-mindmap-card .mindmap-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.mindmap-card.bf-mindmap-card .feature-tag {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--green-500);
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.mindmap-card.bf-mindmap-card .btn-mindmap.btn-bf {
+  background: linear-gradient(135deg, var(--green-500), var(--green-700));
+  color: #fff;
+}
+
+.mindmap-card.bf-mindmap-card .btn-mindmap.btn-bf:hover {
+  background: linear-gradient(135deg, var(--green-700), var(--green-500));
+}
+
+/* ===== BANNER AMOSTRA BLACK FRIDAY ===== */
+.banner-amostra.bf-banner-amostra {
+  background: linear-gradient(135deg, var(--bf-red), var(--bf-orange));
+  color: #fff;
+  text-align: center;
+  padding: 3rem 2rem;
+  margin: 3rem auto;
+  max-width: 1200px;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 40px rgba(220, 20, 60, 0.3);
+  position: relative;
+  overflow: hidden;
+  border: 3px solid var(--bf-gold);
+}
+
+.bf-sparkles {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 3rem;
+  animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.3; transform: scale(1) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.2) rotate(180deg); }
+}
+
+.banner-amostra.bf-banner-amostra h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.banner-amostra.bf-banner-amostra p {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  opacity: 0.95;
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-amostra.btn-bf-amostra {
+  display: inline-block;
+  background: #fff;
+  color: var(--bf-red);
+  padding: 1rem 2.5rem;
+  border-radius: 2rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 1rem;
+}
+
+.btn-amostra.btn-bf-amostra:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  background: var(--bf-gold);
+  color: var(--bf-black);
+}
+
+/* ===== FEATURES BLACK FRIDAY ===== */
+.features.bf-features {
+  padding: 4rem 0;
+  text-align: center;
+  background: var(--bf-black);
+  border-top: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.feature.bf-feature {
+  background: linear-gradient(135deg, var(--bf-dark), var(--bf-darker));
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.1);
+  transition: all 0.3s;
+  border: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+.feature.bf-feature:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 35px rgba(255, 215, 0, 0.3);
+  border-color: var(--bf-gold);
+}
+
+.feature.bf-feature .feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature.bf-feature h3 {
+  color: var(--bf-gold);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.feature.bf-feature p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* ===== TESTIMONIALS BLACK FRIDAY ===== */
+.testimonials.bf-testimonials {
+  background: linear-gradient(135deg, var(--bf-darker), var(--bf-black));
+  color: #fff;
+  padding: 4rem 0;
+  text-align: center;
+  border-top: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+.testimonials.bf-testimonials h2 {
+  color: var(--bf-gold);
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.testimonials-slider {
+  margin: 0 -15px;
+}
+
+.testimonials-slider .slick-list {
+  padding: 20px 0 40px;
+}
+
+.testimonial.bf-testimonial {
+  background: linear-gradient(135deg, var(--bf-dark), var(--bf-black));
+  color: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin: 0 15px;
+  height: auto;
+  position: relative;
+  border: 2px solid rgba(255, 215, 0, 0.2);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.1);
+}
+
+.testimonial.bf-testimonial:before {
+  content: '"';
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  font-size: 3rem;
+  color: var(--bf-gold);
+  opacity: 0.2;
+}
+
+.bf-stars {
+  color: var(--bf-gold);
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.testimonial.bf-testimonial p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+.testimonial.bf-testimonial h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--bf-gold);
+}
+
+/* ===== FAQ BLACK FRIDAY ===== */
+.faq.bf-faq {
+  padding: 4rem 0;
+  background: var(--bf-black);
+}
+
+details.bf-faq-item {
+  background: linear-gradient(135deg, var(--bf-dark), var(--bf-darker));
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.1);
+  transition: all 0.3s;
+  border: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+details.bf-faq-item:hover {
+  box-shadow: 0 6px 25px rgba(255, 215, 0, 0.2);
+  border-color: var(--bf-gold);
+}
+
+details.bf-faq-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--bf-gold);
+  outline: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+details.bf-faq-item summary:after {
+  content: '+';
+  font-size: 1.5rem;
+  color: var(--bf-gold);
+  transition: transform 0.3s;
+}
+
+details.bf-faq-item[open] summary:after {
+  transform: rotate(45deg);
+}
+
+details.bf-faq-item[open] summary {
+  margin-bottom: 1rem;
+}
+
+details.bf-faq-item p {
+  color: #ddd;
+  line-height: 1.7;
+}
+
+/* ===== CTA BLACK FRIDAY ===== */
+.cta.bf-cta {
+  background: linear-gradient(135deg, var(--bf-red), var(--bf-orange));
+  color: #fff;
+  text-align: center;
+  padding: 4rem 0;
+  position: relative;
+  overflow: hidden;
+  border-top: 3px solid var(--bf-gold);
+  border-bottom: 3px solid var(--bf-gold);
+}
+
+.bf-cta-glow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.2) 0%, transparent 70%);
+  animation: float 15s infinite linear;
+}
+
+@keyframes float {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.bf-badge-cta {
+  display: inline-block;
+  background: var(--bf-black);
+  color: var(--bf-gold);
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+  border: 2px solid var(--bf-gold);
+}
+
+.cta.bf-cta h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.cta.bf-cta p {
+  position: relative;
+  z-index: 1;
+}
+
+.bf-cta-urgency {
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 215, 0, 0.5);
+  border-radius: 10px;
+  padding: 1rem 2rem;
+  margin: 1.5rem auto;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 1;
+}
+
+.bf-fire-icon {
+  font-size: 1.5rem;
+  animation: fireFlicker 1.5s infinite;
+}
+
+@keyframes fireFlicker {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.btn-primary.btn-bf-cta-pulse {
+  position: relative;
+  z-index: 1;
+  font-size: 1.1rem;
+  padding: 1.1rem 2.5rem;
+  animation: ctaPulse 2s infinite;
+}
+
+@keyframes ctaPulse {
+  0%, 100% {
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+  }
+  50% {
+    box-shadow: 0 10px 40px rgba(255, 215, 0, 0.7);
+  }
+}
+
+.bf-guarantee {
+  margin-top: 1.5rem;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #fff;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+.bf-shield {
+  font-size: 1.3rem;
+}
+
+/* ===== FOOTER BLACK FRIDAY ===== */
+footer.bf-footer {
+  background: var(--bf-black);
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+  border-top: 2px solid var(--bf-gold);
+}
+
+footer.bf-footer p {
+  margin: 0.5rem 0;
+  opacity: 0.9;
+}
+
+footer.bf-footer strong {
+  color: var(--bf-gold);
+}
+
+/* ===== MEDIA QUERIES TABLET/MOBILE ===== */
+@media(max-width: 768px) {
+  .music-card.bf-music-card img,
+  .mindmap-card.bf-mindmap-card img {
+    height: 240px;
+    object-fit: contain;
+    background: var(--bf-darker);
+  }
+  
+  .music-slider,
+  .mindmaps-slider {
+    margin: 0 -10px;
+  }
+  
+  .music-card.bf-music-card,
+  .mindmap-card.bf-mindmap-card {
+    margin: 0 10px;
+  }
+  
+  .music-card.bf-music-card .music-content,
+  .mindmap-card.bf-mindmap-card .mindmap-content {
+    padding: 1.2rem;
+  }
+  
+  .music-card.bf-music-card h3,
+  .mindmap-card.bf-mindmap-card h3 {
+    font-size: 1.15rem;
+  }
+  
+  .banner-amostra.bf-banner-amostra {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .banner-amostra.bf-banner-amostra h2 {
+    font-size: 1.7rem;
+  }
+  
+  .cta.bf-cta h2 {
+    font-size: 1.9rem;
+  }
+}
+
+@media(max-width: 480px) {
+  .container {
+    width: 95%;
+    padding: 1.5rem 0;
+  }
+  
+  .music-card.bf-music-card,
+  .mindmap-card.bf-mindmap-card {
+    margin: 0 5px;
+  }
+  
+  .music-card.bf-music-card img,
+  .mindmap-card.bf-mindmap-card img {
+    height: 200px;
+  }
+  
+  .music-slider .slick-list,
+  .mindmaps-slider .slick-list {
+    padding: 10px 0 30px;
+  }
+  
+  .music-card.bf-music-card p,
+  .mindmap-card.bf-mindmap-card p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  
+  .mindmap-card.bf-mindmap-card .feature-tag,
+  .music-card.bf-music-card .music-genre {
+    font-size: 0.65rem;
+    padding: 0.25rem 0.6rem;
+  }
+  
+  .banner-amostra.bf-banner-amostra {
+    padding: 2rem 1.5rem;
+    margin: 2rem auto;
+  }
+  
+  .banner-amostra.bf-banner-amostra h2 {
+    font-size: 1.5rem;
+  }
+  
+  .banner-amostra.bf-banner-amostra p {
+    font-size: 0.9rem;
+  }
+  
+  .btn-amostra.btn-bf-amostra {
+    padding: 0.8rem 2rem;
+    font-size: 0.9rem;
+  }
+  
+  .cta.bf-cta h2 {
+    font-size: 1.6rem;
+  }
+  
+  .btn-primary.btn-bf-cta-pulse {
+    font-size: 0.95rem;
+    padding: 0.9rem 2rem;
+  }
+  
+  .bf-cta-urgency {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* FIM DO BELOW FOLD CSS BLACK FRIDAY */

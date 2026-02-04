@@ -1,0 +1,74 @@
+/*
+Theme Name:   Academia do Raciocínio - Otimizado
+Theme URI:    https://concursos.academiadoraciocinio.com
+Description:  Child theme otimizado para performance e Web Vitals. Implementa Critical CSS, lazy loading, e otimizações avançadas de performance.
+Author:       Academia do Raciocínio
+Author URI:   https://concursos.academiadoraciocinio.com
+Template:     twentytwentyfive
+Version:      1.0.0
+License:      GNU General Public License v2 or later
+License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  academia-raciocinio-optimized
+Tags:         performance, optimization, web-vitals, fast-loading
+*/
+
+/**
+ * ========================================================================
+ * ACADEMIA DO RACIOCÍNIO - CHILD THEME OTIMIZADO
+ * ========================================================================
+ * 
+ * Este child theme foi criado especificamente para otimizar a performance
+ * da landing page, focando em:
+ * 
+ * ✅ Largest Contentful Paint (LCP) < 2.5s
+ * ✅ First Input Delay (FID) < 100ms
+ * ✅ Cumulative Layout Shift (CLS) < 0.1
+ * ✅ PageSpeed Score 90+
+ * 
+ * ESTRUTURA:
+ * - Critical CSS inline no <head>
+ * - CSS acima da dobra com prioridade
+ * - CSS abaixo da dobra carregado assíncrono
+ * - Lazy loading de imagens e sliders
+ * - WebP/AVIF com fallback
+ * - Scripts otimizados e defer/async
+ * 
+ * IMPORTANTE:
+ * Substitua [NOME-DO-TEMA-PAI] acima pelo nome correto do seu tema pai
+ * antes de ativar este child theme.
+ * 
+ * ========================================================================
+ */
+
+/**
+ * NOTA: O CSS principal está separado em arquivos otimizados:
+ * 
+ * 1. critical.css      - Inline no <head> via functions.php
+ * 2. above-fold.min.css - Carregado com prioridade alta
+ * 3. below-fold.min.css - Carregado de forma assíncrona
+ * 
+ * Esta abordagem garante o melhor desempenho possível.
+ */
+
+/**
+ * ========================================================================
+ * CUSTOMIZAÇÕES ADICIONAIS (Opcional)
+ * ========================================================================
+ * 
+ * Você pode adicionar customizações CSS específicas abaixo, mas lembre-se:
+ * - Mantenha o CSS mínimo aqui
+ * - Para mudanças maiores, edite os arquivos em /assets/css/
+ * - Teste sempre em mobile e desktop
+ */
+
+/* Exemplo de customização:
+.custom-class {
+    color: #0a1e6c;
+}
+*/
+
+/**
+ * ========================================================================
+ * FIM DO STYLE.CSS
+ * ========================================================================
+ */

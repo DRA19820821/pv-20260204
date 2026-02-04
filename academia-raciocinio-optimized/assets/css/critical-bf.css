@@ -1,0 +1,704 @@
+/*! Critical CSS BLACK FRIDAY - Academia do Raciocínio | Inline no <head> */
+
+/* === 1. VARIÁVEIS CSS BLACK FRIDAY === */
+:root {
+  /* Cores Black Friday */
+  --bf-black: #000000;
+  --bf-dark: #1a1a1a;
+  --bf-darker: #0d0d0d;
+  --bf-gold: #FFD700;
+  --bf-orange: #FF6B35;
+  --bf-red: #DC143C;
+  --bf-yellow: #FFA500;
+  
+  /* Cores originais (mantidas para compatibilidade) */
+  --blue-900: #0a1e6c;
+  --blue-700: #1c3fdc;
+  --blue-500: #4367ff;
+  --blue-200: #a8baff;
+  --purple-700: #7c3aed;
+  --purple-500: #8b5cf6;
+  --green-700: #047857;
+  --green-500: #10b981;
+  --gray-900: #1e1e1e;
+  --gray-700: #3d3d3d;
+  --gray-100: #f5f6fa;
+}
+
+/* === 2. RESET CRÍTICO === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bf-darker);
+  color: #fff;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.black-friday-theme {
+  background: linear-gradient(180deg, var(--bf-black) 0%, var(--bf-dark) 50%, var(--bf-darker) 100%);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* === 3. CONTAINER === */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* === 4. TOP BANNER BLACK FRIDAY === */
+.bf-top-banner {
+  background: linear-gradient(90deg, var(--bf-red) 0%, var(--bf-orange) 50%, var(--bf-red) 100%);
+  color: #fff;
+  padding: 0.75rem 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 4px 12px rgba(220, 20, 60, 0.5); }
+  50% { box-shadow: 0 4px 20px rgba(255, 107, 53, 0.8); }
+}
+
+.bf-top-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.bf-flash {
+  background: var(--bf-black);
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.bf-discount {
+  font-size: 1.3rem;
+  color: var(--bf-gold);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.bf-timer {
+  color: #fff;
+}
+
+#countdown {
+  font-family: 'Courier New', monospace;
+  font-weight: 800;
+  color: var(--bf-gold);
+  font-size: 1.1rem;
+}
+
+/* === 5. HEADER BLACK FRIDAY === */
+header.bf-header {
+  background: var(--bf-black);
+  color: #fff;
+  padding: 1rem 0;
+  position: sticky;
+  top: 43px;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+  border-bottom: 2px solid var(--bf-gold);
+}
+
+header.bf-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+header.bf-header .logo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #fff;
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid var(--bf-gold);
+}
+
+.logo-text {
+  font-size: 1.25rem;
+  background: linear-gradient(135deg, var(--bf-gold), var(--bf-orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* === 6. NAVEGAÇÃO BLACK FRIDAY === */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s;
+  position: relative;
+  padding: 0.3rem 0.7rem;
+  border-radius: 5px;
+}
+
+/* SOCIAL LINKS - HEADER */
+.social-links-header {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-left: 2rem;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(236, 72, 153, 0.1);
+  color: #ec4899;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background: #ec4899;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* SOCIAL LINKS - FOOTER */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.social-links-footer {
+  text-align: center;
+}
+
+.social-links-footer h3 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.social-icons-footer {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.social-icons-footer a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(236, 72, 153, 0.2);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.social-icons-footer a:hover {
+  background: #ec4899;
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .social-links-header {
+    display: none; /* Esconde no mobile para não sobrecarregar o menu */
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .social-links-footer {
+    width: 100%;
+  }
+}
+
+nav a:hover {
+  background: rgba(255, 215, 0, 0.1);
+  color: var(--bf-gold);
+}
+
+/* === 7. HERO BLACK FRIDAY === */
+.hero.bf-hero {
+  background: linear-gradient(135deg, var(--bf-black) 0%, var(--bf-dark) 100%);
+  color: #fff;
+  padding: 5rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid var(--bf-gold);
+}
+
+/* MANIFESTO SECTION */
+.manifesto-section {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+.manifesto-section .section-header h2,
+.manifesto-section .section-header p {
+  color: #fff;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+  max-width: 900px;
+  margin: 2rem auto;
+  border-radius: 1rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  border: 3px solid #ec4899;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+}
+
+@media (max-width: 768px) {
+  .video-wrapper {
+    max-width: 100%;
+    border-radius: 0.5rem;
+  }
+}
+
+.bf-particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-image: 
+    radial-gradient(2px 2px at 20% 30%, var(--bf-gold), transparent),
+    radial-gradient(2px 2px at 60% 70%, var(--bf-orange), transparent),
+    radial-gradient(1px 1px at 50% 50%, var(--bf-red), transparent);
+  background-size: 200% 200%;
+  animation: particles 20s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes particles {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+
+.bf-badge-main {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--bf-red), var(--bf-orange));
+  color: #fff;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(220, 20, 60, 0.5);
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.bf-highlight {
+  color: var(--bf-gold);
+  font-size: 1.3em;
+  text-shadow: 3px 3px 6px rgba(255, 215, 0, 0.5);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.bf-subtitle {
+  font-size: 0.7em;
+  color: var(--bf-orange);
+}
+
+.hero.bf-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  position: relative;
+  z-index: 10;
+}
+
+.hero.bf-hero p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-price-strike {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem !important;
+  flex-wrap: wrap;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 1.3rem;
+  opacity: 0.7;
+}
+
+.new-price {
+  color: var(--bf-gold);
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.bf-urgency-box {
+  background: rgba(220, 20, 60, 0.2);
+  border: 2px solid var(--bf-red);
+  border-radius: 10px;
+  padding: 1rem 2rem;
+  margin: 1.5rem auto;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  animation: urgencyPulse 2s infinite;
+}
+
+@keyframes urgencyPulse {
+  0%, 100% { border-color: var(--bf-red); }
+  50% { border-color: var(--bf-orange); }
+}
+
+.bf-urgency-icon {
+  font-size: 1.5rem;
+  animation: swing 1s infinite;
+}
+
+@keyframes swing {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+
+.bf-urgency-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* === 8. BOTÕES BLACK FRIDAY === */
+.btn-primary {
+  background: linear-gradient(135deg, var(--bf-gold), var(--bf-orange));
+  color: var(--bf-black);
+  padding: 0.9rem 2.2rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  display: inline-block;
+  transition: all 0.3s;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 30px rgba(255, 215, 0, 0.6);
+}
+
+.btn-bf-pulse {
+  animation: buttonPulse 2s infinite;
+}
+
+@keyframes buttonPulse {
+  0%, 100% { box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4); }
+  50% { box-shadow: 0 6px 30px rgba(255, 107, 53, 0.6); }
+}
+
+.btn-bf-secondary {
+  background: rgba(255, 215, 0, 0.1);
+  color: var(--bf-gold);
+  border: 2px solid var(--bf-gold);
+}
+
+.btn-bf-secondary:hover {
+  background: var(--bf-gold);
+  color: var(--bf-black);
+}
+
+/* === 9. HAMBURGER MENU === */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: var(--bf-gold);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+/* === 10. SECTION HEADERS BLACK FRIDAY === */
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.bf-section-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--bf-red), var(--bf-orange));
+  color: #fff;
+  padding: 0.4rem 1.2rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 10px rgba(220, 20, 60, 0.4);
+}
+
+.bf-section-header h2 {
+  font-size: 2.2rem;
+  color: var(--bf-gold);
+  margin-bottom: 1rem;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.bf-section-header p {
+  color: #ddd;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* === 11. RESPONSIVO MOBILE === */
+@media (max-width: 768px) {
+  .bf-top-content {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+  
+  .bf-discount {
+    font-size: 1.1rem;
+  }
+  
+  #countdown {
+    font-size: 0.95rem;
+  }
+  
+  .hero.bf-hero h1 {
+    font-size: 1.8rem;
+  }
+  
+  .bf-highlight {
+    font-size: 1.2em;
+  }
+  
+  .hero.bf-hero p {
+    font-size: 1rem;
+  }
+  
+  .new-price {
+    font-size: 1.5rem;
+  }
+  
+  .old-price {
+    font-size: 1.1rem;
+  }
+  
+  .btn-primary {
+    padding: 0.8rem 1.8rem;
+    font-size: 0.95rem;
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+  
+  nav ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bf-black);
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    border-top: 2px solid var(--bf-gold);
+  }
+  
+  nav ul.show {
+    display: flex;
+  }
+  
+  .bf-section-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .container {
+    width: 95%;
+  }
+  
+  .bf-urgency-box {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .bf-top-banner {
+    padding: 0.5rem 0;
+  }
+  
+  .bf-top-content {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .hero.bf-hero {
+    padding: 3rem 0;
+  }
+  
+  .hero.bf-hero h1 {
+    font-size: 1.5rem;
+  }
+  
+  .bf-badge-main {
+    font-size: 0.75rem;
+    padding: 0.4rem 1rem;
+  }
+  
+  .logo-text {
+    font-size: 1.1rem;
+  }
+  
+  .bf-section-header h2 {
+    font-size: 1.6rem;
+  }
+  
+  .bf-urgency-box {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}
+
+/* === 12. ANIMAÇÕES BLACK FRIDAY === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero.bf-hero h1 {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.hero.bf-hero p {
+  animation: fadeInUp 0.8s ease-out 0.2s backwards;
+}
+
+/* === 13. UTILITY CLASSES === */
+.text-center {
+  text-align: center;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.mb-2 {
+  margin-bottom: 2rem;
+}
+
+/* === FIM DO CRITICAL CSS BLACK FRIDAY === */
